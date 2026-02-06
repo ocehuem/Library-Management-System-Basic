@@ -1,0 +1,40 @@
+{
+     "customers": [
+          {
+               "borrowedBooks": [
+                    "Clean Code",
+                    "The Hobbit",
+                    "the dreams"
+               ],
+               "loginid": "cust_aarav"
+          },
+          {
+               "borrowedBooks": [
+                    "Data Structures in C++"
+               ],
+               "loginid": "cust_diyaa"
+          },
+          {
+               "borrowedBooks": [],
+               "loginid": "cust_kiran"
+          },
+          {
+               "borrowedBooks": [
+                    "Atomic Habits"
+               ],
+               "loginid": "cust_riya"
+          },
+          {
+               "borrowedBooks": [
+                    "Data Structures in C++"
+               ],
+               "loginid": "s"
+          },
+          {
+               "borrowedBooks": [
+                    "Clean Code"
+               ],
+               "loginid": "f"
+          }
+     ]
+}

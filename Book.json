@@ -1,0 +1,53 @@
+{
+     "books": [
+          {
+               "bookCountAvail": 6,
+               "bookGenre": "Programming",
+               "bookId": 201,
+               "bookTitle": "Clean Code",
+               "bookTotalCount": 8
+          },
+          {
+               "bookCountAvail": 4,
+               "bookGenre": "Fantasy",
+               "bookId": 202,
+               "bookTitle": "The Hobbit",
+               "bookTotalCount": 6
+          },
+          {
+               "bookCountAvail": 3,
+               "bookGenre": "Education",
+               "bookId": 203,
+               "bookTitle": "Data Structures in C++",
+               "bookTotalCount": 5
+          },
+          {
+               "bookCountAvail": 3,
+               "bookGenre": "Self-Help",
+               "bookId": 204,
+               "bookTitle": "Atomic Habits",
+               "bookTotalCount": 4
+          },
+          {
+               "bookCountAvail": 4,
+               "bookGenre": "fantasy",
+               "bookId": 109,
+               "bookTitle": "the dreams",
+               "bookTotalCount": 5
+          },
+          {
+               "bookCountAvail": 4,
+               "bookGenre": "inspiration",
+               "bookId": 102,
+               "bookTitle": "dream come true",
+               "bookTotalCount": 4
+          },
+          {
+               "bookCountAvail": 3,
+               "bookGenre": "horror",
+               "bookId": 103,
+               "bookTitle": "the morning dreams",
+               "bookTotalCount": 3
+          }
+     ]
+}

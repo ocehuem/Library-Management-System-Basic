@@ -1,0 +1,49 @@
+{
+    "users": [
+        {
+            "loginid": "lib_admin",
+            "password": "Admin@123",
+            "userType": 0
+        },
+        {
+            "loginid": "cust_aarav",
+            "password": "Aar@111",
+            "userType": 1
+        },
+        {
+            "loginid": "cust_diyaa",
+            "password": "Diy@222",
+            "userType": 1
+        },
+        {
+            "loginid": "cust_kiran",
+            "password": "Kir@333",
+            "userType": 1
+        },
+        {
+            "loginid": "cust_riya",
+            "password": "Riy@444",
+            "userType": 1
+        },
+        {
+            "loginid": "a",
+            "password": "z",
+            "userType": 0
+        },
+        {
+            "loginid": "s",
+            "password": "d",
+            "userType": 1
+        },
+        {
+            "loginid": "",
+            "password": "",
+            "userType": 0
+        },
+        {
+            "loginid": "f",
+            "password": "er",
+            "userType": 1
+        }
+    ]
+}
